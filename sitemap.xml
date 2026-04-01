@@ -11,68 +11,88 @@
     <image:image>
       <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/portrait.jpg</image:loc>
       <image:title>小野絢花 ポートレート</image:title>
-      <image:caption>中世・ルネサンス古楽鍵盤奏者 小野絢花</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/renaissance-painting.jpg</image:loc>
-      <image:title>ルネサンス期の鍵盤演奏</image:title>
-      <image:caption>ルネサンス期の鍵盤楽器演奏の様子</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/performance.jpg</image:loc>
       <image:title>演奏会の様子</image:title>
-      <image:caption>チェンバロとグランドピアノの共演 - リサイタルにて</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/renaissance-painting.jpg</image:loc>
+      <image:title>ルネサンス期の鍵盤演奏</image:title>
     </image:image>
     <image:image>
       <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/piano.jpg</image:loc>
       <image:title>Steinway &amp; Sons</image:title>
-      <image:caption>Steinway &amp; Sons ピアノ</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/portative-organ.jpg</image:loc>
+      <image:title>ポルタティフオルガン</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/pipe-organ.jpg</image:loc>
+      <image:title>パイプオルガン</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/hammered-clavicymbalum.jpg</image:loc>
+      <image:title>ハンマークラヴィシンバルム</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/renaissance-harpsichord.jpg</image:loc>
+      <image:title>ルネサンス期チェンバロ</image:title>
     </image:image>
   </url>
 
-  <!-- Biography セクション -->
+  <!-- Biography -->
   <url>
-    <loc>https://onochanman246-maker.github.io/ayaka-ono/#biography</loc>
+    <loc>https://onochanman246-maker.github.io/ayaka-ono/biography.html</loc>
     <lastmod>2026-04-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Concerts セクション -->
+  <!-- Concerts -->
   <url>
-    <loc>https://onochanman246-maker.github.io/ayaka-ono/#concerts</loc>
+    <loc>https://onochanman246-maker.github.io/ayaka-ono/concerts.html</loc>
     <lastmod>2026-04-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Repertoire セクション -->
+  <!-- Instruments -->
   <url>
-    <loc>https://onochanman246-maker.github.io/ayaka-ono/#repertoire</loc>
+    <loc>https://onochanman246-maker.github.io/ayaka-ono/instruments.html</loc>
+    <lastmod>2026-04-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Repertoire -->
+  <url>
+    <loc>https://onochanman246-maker.github.io/ayaka-ono/repertoire.html</loc>
     <lastmod>2026-04-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
-  <!-- Media セクション -->
+  <!-- Media -->
   <url>
-    <loc>https://onochanman246-maker.github.io/ayaka-ono/#media</loc>
+    <loc>https://onochanman246-maker.github.io/ayaka-ono/media.html</loc>
     <lastmod>2026-04-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
-  <!-- Teaching セクション -->
+  <!-- Teaching -->
   <url>
-    <loc>https://onochanman246-maker.github.io/ayaka-ono/#teaching</loc>
+    <loc>https://onochanman246-maker.github.io/ayaka-ono/teaching.html</loc>
     <lastmod>2026-04-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
-  <!-- Contact セクション -->
+  <!-- Contact -->
   <url>
-    <loc>https://onochanman246-maker.github.io/ayaka-ono/#contact</loc>
+    <loc>https://onochanman246-maker.github.io/ayaka-ono/contact.html</loc>
     <lastmod>2026-04-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>

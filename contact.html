@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | 小野 絢花 - Ayaka Ono</title>
+    <meta name="description" content="小野絢花へのお問い合わせ。コンサート出演依頼、レッスンのお問い合わせ。">
+    <link rel="canonical" href="https://onochanman246-maker.github.io/ayaka-ono/contact.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Serif+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button class="lang-toggle" id="lang-toggle" title="Switch Language">EN / 日本語</button>
+
+    <nav id="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">Ayaka Ono</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Top</a></li>
+                <li><a href="index.html#biography">Biography</a></li>
+                <li><a href="index.html#concerts">Concerts</a></li>
+                <li><a href="index.html#instruments">Instruments</a></li>
+                <li><a href="index.html#repertoire">Repertoire</a></li>
+                <li><a href="index.html#media">Media</a></li>
+                <li><a href="index.html#teaching">Teaching</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="detail-header">
+        <div class="container">
+            <h1>Contact</h1>
+        </div>
+    </div>
+
+    <div class="detail-body">
+        <div class="container">
+            <div class="contact-content">
+                <p data-ja="コンサートへの出演依頼、レッスンのお問い合わせ、その他ご相談は下記フォームよりご連絡ください。" data-en="For concert bookings, lesson inquiries, and other requests, please use the form below.">コンサートへの出演依頼、レッスンのお問い合わせ、<br>その他ご相談は下記フォームよりご連絡ください。</p>
+
+                <form class="contact-form" action="https://formsubmit.co/ayaka129246@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="ウェブサイトからのお問い合わせ">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://onochanman246-maker.github.io/ayaka-ono/">
+                    <div class="form-group">
+                        <label for="name" data-ja="お名前" data-en="Name">お名前</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-ja="メールアドレス" data-en="Email">メールアドレス</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" data-ja="件名" data-en="Subject">件名</label>
+                        <input type="text" id="subject" name="_subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-ja="メッセージ" data-en="Message">メッセージ</label>
+                        <textarea id="message" name="message" rows="8" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit" data-ja="送信する" data-en="Send">送信する</button>
+                </form>
+
+                <div class="contact-info">
+                    <a href="mailto:ayaka129246@gmail.com" class="contact-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+                        ayaka129246@gmail.com
+                    </a>
+                </div>
+                <p class="contact-org" data-ja="マネジメント: Office Renaissance（オフィス ルネサンス）" data-en="Management: Office Renaissance">マネジメント: Office Renaissance（オフィス ルネサンス）</p>
+            </div>
+
+            <div class="btn-back-wrap">
+                <a href="index.html#contact" class="btn-back" data-ja="← トップに戻る" data-en="← Back to Top">← トップに戻る</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p class="footer-name">Ayaka Ono</p>
+                <p class="footer-desc">Medieval & Renaissance Keyboard / Piano</p>
+                <p class="footer-copy">&copy; 2025 Ayaka Ono. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
