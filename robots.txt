@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://onochanman246-maker.github.io/ayaka-ono/sitemap.xml
