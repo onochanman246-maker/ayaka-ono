@@ -13,32 +13,8 @@
       <image:title>小野絢花 ポートレート</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/performance.jpg</image:loc>
-      <image:title>演奏会の様子</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/renaissance-painting.jpg</image:loc>
       <image:title>ルネサンス期の鍵盤演奏</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/piano.jpg</image:loc>
-      <image:title>Steinway &amp; Sons</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/portative-organ.jpg</image:loc>
-      <image:title>ポルタティフオルガン</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/pipe-organ.jpg</image:loc>
-      <image:title>パイプオルガン</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/hammered-clavicymbalum.jpg</image:loc>
-      <image:title>ハンマークラヴィシンバルム</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://onochanman246-maker.github.io/ayaka-ono/images/renaissance-harpsichord.jpg</image:loc>
-      <image:title>ルネサンス期チェンバロ</image:title>
     </image:image>
   </url>
 
@@ -56,30 +32,6 @@
     <lastmod>2026-04-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-
-  <!-- Instruments -->
-  <url>
-    <loc>https://onochanman246-maker.github.io/ayaka-ono/instruments.html</loc>
-    <lastmod>2026-04-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Repertoire -->
-  <url>
-    <loc>https://onochanman246-maker.github.io/ayaka-ono/repertoire.html</loc>
-    <lastmod>2026-04-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Media -->
-  <url>
-    <loc>https://onochanman246-maker.github.io/ayaka-ono/media.html</loc>
-    <lastmod>2026-04-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
 
   <!-- Teaching -->

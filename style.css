@@ -158,7 +158,7 @@ a:hover { color: var(--gold); }
     display: flex;
     align-items: center;
     justify-content: center;
-    background: url('images/top.jpg') center center / cover no-repeat;
+    background: linear-gradient(180deg, #2c4a3e 0%, #1e3228 100%);
 }
 
 .hero-overlay {
